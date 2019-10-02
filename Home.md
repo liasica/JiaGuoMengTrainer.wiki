@@ -1,7 +1,7 @@
 家国梦自动化使用教程
 > 按键精灵手机助手基本操作方法请使用搜索引擎
 
-1. [下载最新脚本](https://github.com/liasica/JiaGuoMengTrainer/releases)
+1. [下载最新脚本](https://github.com/liasica/JiaGuoMengTrainer/releases) - 下载`.mqb`文件
 2. 运行按键精灵手机助手并连接手机
 3. [导入](导入)
 4. [自动化设定](自动化设定)
